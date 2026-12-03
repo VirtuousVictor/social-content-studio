@@ -25,6 +25,22 @@ Treat these as diagnostic possibilities, not automatic fixes:
 
 Preserve approved material. Update only affected deliverables unless a change creates downstream consequences.
 
+## Trace a corrected claim
+
+Capture the new fact, what it supersedes, the confirming source and its scope: brand, model, market, asset or effective date wherever those distinctions matter. Keep unknowns open. An accessory confirmed in one box says nothing about the contents of another. Use the project's existing product profile or record if maintaining it is part of the job.
+
+Follow the meaning of the old claim through the relevant drafts: dialogue, subtitles, on-screen graphics, prompts, product copy, captions and visual directions may express the same claim without sharing words. Trace translations, comparisons and shared templates. For a mixed-model sentence, split or qualify only the affected part. If old artwork contains the claim, identify the usable artwork or flag the text for replacement in the edit.
+
+Revise the authorized surfaces and check again for the old meaning. If the user asks only for an audit, provide the affected locations and replacement wording. If the request is narrower, deliver that subset and briefly flag other material needing attention. Treat approved archives and published posts as historical unless their revision is requested; identify a correction needed on a live post separately. When reporting completion, distinguish what was changed, what was checked, and what could not be inspected.
+
+## Turn a rendered cut into a revision
+
+Find the preferred reference, the cut under review, and the brief, prompt or source assets if supplied. Use each cut's own timebase. For each material mismatch, identify the interval, what was seen or heard, what the reference or brief calls for, and the smallest change a producer can verify. Label uncertainty. A still can show layout; motion needs a sequence, audio judgments need audio, and a playback metric needs data. If media is missing, base the handoff on the available evidence and identify the missing check.
+
+Trace the mismatch back as far as the evidence allows. If the script or fact is wrong, correct the affected line and dependent outputs. If an otherwise correct shot has a generated action or product error that editing cannot fix, change only that shot's prompt and specify its entry and exit for regeneration. If the approved footage or motion master already exists, give the editor the asset, source and destination in/out as available, timing, ratio and sound treatment relevant to the fix. Preserve usable shots. Distinguish the proposed remedy from a proven root cause or a completed edit.
+
+Specify a visible or audible acceptance check. When the user singles out a successful result, carry only the confirmed preference, with its example and scope, into the existing project record when authorized. Mark your interpretation as such. Apply it in the next matching brief; keep episode-specific instructions and another brand's rules local.
+
 ## Response and tracking
 
 Summarize the interpretation, concrete proposed action, what stays, what changes, and what still needs approval. For external client wording, acknowledge the concern and describe the fix without exposing internal doubts. Track version, owner, deadline, and unresolved risks.

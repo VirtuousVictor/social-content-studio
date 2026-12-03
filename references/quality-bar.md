@@ -28,13 +28,14 @@ For TVC/brand-film requests, also verify the selected narrative model, product-w
 - Versions, pass/fail criteria, and regeneration instructions are traceable when coordination is requested.
 
 ## Edit and delivery
-- Opening hook, product proof, emotional peak, and brand landing are legible.
+- Check the chosen format. A story earns its payoff through a character's choice. A question gets a direct answer backed by an identifiable product fact. A demonstration lets someone follow the action and identify the verified result.
 - Music, effects, voice-over, overlays, and silence are timed intentionally.
-- The ending resolves the story within the requested runtime. Check end-card artwork and duration when specified by the current project.
+- Time the decisive action, any required hold and the result within the requested runtime. Check end-card artwork and duration when specified by the current project.
 - Versions, ratios, durations, known issues, and approvals are stated.
 
 ## Platform delivery and operation
-- Copy is distinct, descriptive, native to each platform, and localized.
+- The deliverables match the current selection of platforms and placements. Publication copy is distinct for each selected platform even when the video is shared.
+- For a video package, the user sees the reuse or split recommendation first. Confirm that each additional video prompt needs footage an edit of the shared master cannot supply.
 - Emojis support readability and match the brand tone.
 - No unsupported views, reach, virality, sales, or engagement claim is made.
 - File, research, generation, and external-action status is reported accurately.

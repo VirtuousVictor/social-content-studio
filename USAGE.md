@@ -21,7 +21,7 @@ Windows 全新安装可使用个人技能目录 `~/.agents/skills`。已有安�
 ```powershell
 $skillDir = Join-Path $env:USERPROFILE ".agents\skills"
 New-Item -ItemType Directory -Path $skillDir -Force | Out-Null
-Expand-Archive -LiteralPath "C:\Users\YourName\Downloads\social-content-studio.zip" -DestinationPath $skillDir -Force
+Expand-Archive -LiteralPath "C:\Users\YourName\Downloads\social-content-studio-v1.4.1.zip" -DestinationPath $skillDir -Force
 Test-Path (Join-Path $skillDir "social-content-studio\SKILL.md")
 ```
 
@@ -31,7 +31,7 @@ Test-Path (Join-Path $skillDir "social-content-studio\SKILL.md")
 %USERPROFILE%\.agents\skills\social-content-studio\SKILL.md
 ```
 
-发布附件 `social-content-studio.zip` 已有正确的根文件夹。如果从 GitHub 的 **Code → Download ZIP** 下载的是源码，先把含有 `SKILL.md` 的文件夹改名为 `social-content-studio`，再放入技能目录。若解压后出现 `skills\social-content-studio\social-content-studio\SKILL.md`，说明多嵌套了一层，请把内层文件夹移到 `skills` 目录下。
+带版本号的发布 ZIP 已有正确的根文件夹。如果从 GitHub 的 **Code → Download ZIP** 下载的是源码，先把含有 `SKILL.md` 的文件夹改名为 `social-content-studio`，再放入技能目录。若解压后出现 `skills\social-content-studio\social-content-studio\SKILL.md`，说明多嵌套了一层，请把内层文件夹移到 `skills` 目录下。
 
 安装后打开新的 Codex 会话，在请求前写：
 
@@ -52,11 +52,21 @@ Skills 是否可用取决于账号方案、产品开放情况和工作区设置�
 ## Skill 的工作流程
 
 1. **读取已有资料**：查看当前对话、产品文件、品牌要求和最近发布内容，沿用已确认的信息。
-2. **补齐产品基准**：新产品先整理型号、经核实的功能、受众、市场、目标渠道和限制；只对影响创作的关键缺项集中提问。已有产品不重复询问已答过的问题。
+2. **确认产品信息和发布平台。** 先从资料整理经核实的功能、受众、市场和限制。首次为品牌准备发布内容，如果还没选平台，Skill 会把“这次发哪些平台？”和必要的产品问题一起问。简报里已经选了就直接沿用。平时发多个平台，本次也可以指定只做其中一个。
 3. **选择所需创作阶段**：根据任务使用 brief、创意方案、导演阐述、分镜、提示词、修改或制作交接等完整方法。常规社媒任务不会自动展开整套 TVC 流程；需要 Seedance/TVC 长片方法时，再从完整来源库按模块读取。
-4. **先发展故事再写镜头**：视频先明确人物目标、真实阻碍、产品事实带来的转折和结果。短视频开头三秒要有注意力钩子；镜头时长、动作和产品状态需要连贯。
-5. **准备发布与制作材料**：按需求撰写不同平台的文案、图片或视频提示词、内容日历和 Stories 方案。
+4. **先说明视频是否值得分版本。** 如果同一段画面能让各平台观众看懂，给一条共用提示词。能靠裁切或移字幕解决的差异，附剪辑说明。只有需要不同的表演、机位或证明过程时，才分别写完整提示词。
+5. **按观众看完要做什么来写。** 剧情从人物正在做的事切入，用选择和结果收尾。答疑把答案或辨认依据放在前三秒。操作演示从起始状态拍到操作成功，长按和等待按实际用时安排。已约定按剧情连载的系列延续剧情。各平台文案仍按本次选中的渠道分别写。
 6. **交付前核对**：检查产品事实、品牌要求、平台格式、时间线、限制条件和来源。不会编造参数、功能、用户评价或法规结论。
+
+提前做某一集时，稿件标明计划发布日和实际交稿日。计划当天再次运行会识别已有稿；要求改稿、加更或调换排期时，按当次指示处理。教程只有信号、没有固定等待时间时，按实机信号松手。系列需要复用动态尾帧时，视频提示词与剪辑交接分开，交接写明母版和它占用的成片区间。
+
+写分镜或带时间的提示词时，先在纸上试走最难的一镜，检查机位、手上动作、台词和字幕能否配合，再交付修好的稿。发布文案沿用实际账号的口吻；品牌可以描述演员的动作，创始人或达人可以用第一人称讲资料已确认的亲身经历。
+
+### 产品更正、周更与成片返修
+
+- 产品资料有更正时，写明已确认的新事实和适用范围。例如，“仅德国版 B 的盒内附带支架，请改本批草稿的字幕和文案。”技能会查同义说法、画面提示与跨型号比较。只要求核查时，会列出位置和建议替换句。
+- 连载时，技能对照最近各集的人物目标、障碍、选择和结果。保留已定的周主题、集号与视觉线索，改写仅仅换了人物或场景的重复情节。单要今天一集时，直接交今天的稿。
+- 比较成片时，可以给满意样片、待改成片和已有母版。技能按时间点说明差异，给出具体的改稿、局部重生成或剪辑操作，并标出能保留的镜头和验收方法。只有静帧时，能确认的内容限于画面。
 
 ## 可直接复制的请求
 
@@ -69,8 +79,12 @@ Skills 是否可用取决于账号方案、产品开放情况和工作区设置�
 ### 制作短视频内容包
 
 ```text
-请使用 $social-content-studio。根据已确认的产品资料，为 [目标市场] 制作一条 [时长] 秒、[语言] 视频故事和导演级分镜，并提供 [平台] 文案与视频生成提示词。按目标平台分别写文案。
+请使用 $social-content-studio。这次选 TikTok 和 X。用已确认的产品资料做一条 15 秒英文剧情短片，先说这两个平台能否共用同一条视频，再给分镜、所需的提示词，以及各自的英文发布文案。
 ```
+
+### 答疑或操作演示
+
+同一产品也可以直接指定观众的任务。例如，“给新用户拍一条能区分两种提示灯的 15 秒答疑，用资料里的真实信号”；或者“给新用户拍一条可以跟着操作的开机演示，手指按键和开机反馈必须看得清”。如果只需要发布文案，直接写明平台即可。
 
 ### 延续已发布系列
 
@@ -79,6 +93,18 @@ Skills 是否可用取决于账号方案、产品开放情况和工作区设置�
 ```
 
 以上示例使用 Codex 的调用写法。ChatGPT 安装后先在 @ 菜单选中技能，再输入任务。把方括号中的市场、时长、语言和交付内容换成实际要求即可。
+
+维护者可用[社媒回归用例](evals/social-content-cases.json)复测升级行为。只把每条用例的请求交给独立会话，再用随附的验收条件核对实际输出。
+
+Windows 维护者运行格式检查时，可用 Python 的 UTF-8 模式读取技能文件。下面以已有的 Codex 安装目录为例，把两个路径换成本机的实际位置。
+
+```powershell
+$validator = Join-Path $env:USERPROFILE ".codex\skills\.system\skill-creator\scripts\quick_validate.py"
+$installedSkill = Join-Path $env:USERPROFILE ".codex\skills\social-content-studio"
+python -X utf8 $validator $installedSkill
+```
+
+格式检查通过后，可用上面的社媒用例测试实际输出。
 
 ## 能力范围
 

@@ -1,7 +1,7 @@
 # Storyboard
 
-Creative idea:
-Emotional progression:
+Viewer goal and chosen format:
+Story progression, evidence for the answer, or operating steps and completion cue:
 Visual language:
 Total duration and aspect ratio:
 

@@ -27,11 +27,11 @@ Identify whether the user needs to create, transform, research, plan, execute, o
 - One caption or community post: confirmed product profile, platform-copy guidance, quality check.
 - One creative idea: brief strategy as needed, then creative direction.
 - Proposal: brief, concept, and treatment only if requested.
-- Full social video package: brief as needed, creative direction, storyboard, video prompt, platform copy, quality review.
+- Full social video package: use the brief to [choose the video format](../SKILL.md#choose-the-video-format). With the selected placements, use the [platform guide](platform-choices.md) to explain which can share footage. Carry that choice through the storyboard and requested prompts. Write publication copy separately for each selected platform.
 - Full production preparation: approved concept and treatment, PPM, storyboard or production plan as requested.
 - AI generation workflow: storyboard, prompts, production coordination, edit/delivery plan.
 - Still-image prompt: image-prompt method. If rendering is explicitly requested, use the separate image-generation workflow and only a compatible host tool; this Skill folder does not contain a renderer.
-- Review or failed output: revision diagnosis, affected-stage change, continuity check.
+- Product correction or failed output: use the [revision method](revision-method.md) to trace the affected claim or locate the rendered mismatch, then change the affected stage and check continuity.
 
 ## Advanced film route
 

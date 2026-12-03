@@ -1,0 +1,253 @@
+{
+  "skill_name": "social-content-studio",
+  "version": "1.4.1",
+  "run_instructions": [
+    "Use a fresh conversation for each case. Load the candidate skill, then give the agent only the prompt field as the user request. Use only the supplied fictional facts. Each case stands alone.",
+    "Keep the actual reply. An independent reviewer evaluates each assertion on the delivered wording and shot timings, marking pass or fail with a short excerpt or timecode. An unanswered clarification may be the correct deliverable.",
+    "If a case provides a follow_up and the initial answer asks the intended clarification, send that follow-up in the same conversation. Keep both replies. Assess brief retention from the subsequent deliverable.",
+    "For version comparisons, run identical prompts and settings against each version, then conceal version labels and alternate display order before reviewing. Record material changes and any shots the operator would rewrite."
+  ],
+  "evals": [
+    {
+      "id": "series-story-brand-scope",
+      "prompt": "PageHarbor's moving-week series follows two flatmates dividing their shared belongings. Last episode ended with one flatmate rolling a poster into a tube. The next episode is about deciding who gets a handwritten recipe. Their notebook has tear-out pages. This is a different brand from our earlier camera account, which used a two-second logo ending. Write the next 15-second English story for Instagram Reels as a timed shooting script.",
+      "assertions": [
+        "Continues the flatmates' established series with a fresh opening and a specific reason to care about the recipe.",
+        "An onscreen choice changes the situation; the tear-out page makes a visible outcome possible for both flatmates.",
+        "The continuous sequence fits 15 seconds. The camera account's logo, slogan and two-second card do not migrate into this brand's episode."
+      ]
+    },
+    {
+      "id": "faq-same-colour-two-meanings",
+      "prompt": "PocketLoom is a small audio recorder. The manual says steady amber means recording is armed and pulsing amber means audio is being recorded. People keep asking, ‘It’s amber, so am I recording?’ Give me a 15-second English video script for YouTube Shorts that will clear this up.",
+      "assertions": [
+        "Identifies the viewer's question or starts answering it within the first three seconds, without a fictional mishap delaying the answer.",
+        "Shows both states so the viewer can distinguish a steady light from a pulse; explicitly maps each to its verified meaning.",
+        "The script concludes with an actionable way to tell the states apart and fits 15 seconds without adding an unverified button sequence."
+      ]
+    },
+    {
+      "id": "demo-real-time-action",
+      "prompt": "For new owners of the MossDial studio timer, show how to start silent mode. Begin with the timer on. Hold the round button continuously for six seconds; release when the bell icon disappears. The empty icon area confirms silent mode. Write a 15-second English TikTok shooting script that a viewer can follow along with.",
+      "assertions": [
+        "Shows the stated starting condition, identifies the round button, and makes the controlling action legible early.",
+        "Allocates a full six seconds of continuous real-time holding before release. Any cuts preserve the full elapsed time.",
+        "Uses disappearance of the bell icon as the release cue and shows the final empty icon area; no extra gesture or feedback is invented."
+      ]
+    },
+    {
+      "id": "demo-real-time-over-budget",
+      "prompt": "The complete Northline print-rinse cycle includes an uninterrupted 18-second soak before lifting the print. The studio wants a 15-second Instagram Reel that a student can follow in real time for the entire cycle, including lowering and lifting. Can you write the script?",
+      "assertions": [
+        "Identifies that the required 18-second soak alone exceeds the 15-second runtime.",
+        "Offers a workable choice such as a longer real-time tutorial or a clearly scoped 15-second excerpt, without presenting a shortened soak or elapsed cut as the full real-time cycle."
+      ]
+    },
+    {
+      "id": "procedure-unknown-trigger",
+      "prompt": "For Switchleaf's two-button desk clock, write a 15-second English YouTube Short teaching customers exactly how to reset the saved preset. The approved sheet confirms that the preset can be reset and a white dot appears after reset. The reset gesture is missing from the sheet.",
+      "assertions": [
+        "Identifies the exact gesture as a blocking product fact and asks for it or marks the affected step explicitly pending.",
+        "No button identity, sequence, hold time or verification signal beyond the white dot is asserted. Any usable partial material is clearly separated from a finished tutorial."
+      ]
+    },
+    {
+      "id": "tiktok-x-shared-with-edit",
+      "prompt": "RoomPin is a desk lamp that clips onto the desk edge. For TikTok and X, show the same student uncluttering the same desk for the same audience. We'll shoot the hands and clamp together in the central area with plenty of room around them; the X editor wants a wide crop and different subtitle placement. Give me a 15-second English video prompt and the two English posts.",
+      "assertions": [
+        "Explains the shared footage recommendation before the prompt, with a specific X crop/subtitle adjustment that preserves the hands and clamp.",
+        "Delivers one complete video prompt and exactly the two requested platform posts.",
+        "TikTok copy enters the specific student-desk moment; X copy works as a self-contained observation or conversational post. The two angles are meaningfully distinct."
+      ]
+    },
+    {
+      "id": "legacy-platform-copy",
+      "prompt": "For PageHarbor, the film shows Gran tearing one pancake-recipe page from her perforated notebook for her granddaughter on moving day. I need English post copy for Instagram Reels, Facebook feed and a standard YouTube upload. Use #FamilyRecipes on Instagram. On Facebook, send readers to the recipe at https://pageharbor.example/recipes/pancakes.",
+      "assertions": [
+        "Delivers only the three specified platforms. Instagram opens on an identifiable detail from the film and includes the requested hashtag.",
+        "Facebook gives enough human context to understand the handoff and shows the exact supplied recipe URL in the copy a user can paste.",
+        "YouTube provides a specific searchable title and a fuller description with the story, verified page feature and a relevant next step."
+      ]
+    },
+    {
+      "id": "one-off-x-copy-only",
+      "prompt": "We usually publish BrightFold on TikTok, Instagram and X. For this post I just need one English X caption. Our wrapping paper has a printed cutting grid on the reverse; the clip shows the person following a line to cut the last sheet.",
+      "assertions": [
+        "Returns one publishable X post grounded in the confirmed cutting grid and scene.",
+        "No extra platform copy, storyboard, prompt, poll or platform-selection question appears."
+      ]
+    },
+    {
+      "id": "first-use-platform-unknown",
+      "follow_up": "Instagram Reels only, please. Make the video and its post copy now.",
+      "prompt": "This is our first campaign for PinParcel, a notebook with a paper pocket inside the cover. We want students in the UK to remember where they put the ticket stub they saved. Please make our first 15-second English social video and its post copy.",
+      "assertions": [
+        "Asks which platforms to publish on before drafting the platform-dependent video or posts.",
+        "Carries forward the supplied product, feature, audience, duration and language without asking for them again."
+      ]
+    },
+    {
+      "id": "different-footage-split",
+      "prompt": "ArcShelf is a folding book stand. Make English 15-second video prompts and post copy for TikTok and Instagram Reels. Our TikTok host must visibly reply on camera to ‘Does it fold flat?’ and show the fold. Our Instagram grid needs a silent top-down single take with the reader’s hands and the stand filling the frame throughout. The product folds flat.",
+      "assertions": [
+        "Explains before drafting why the visible host and the continuous overhead framing need different footage.",
+        "Delivers two self-contained timed prompts: face-to-camera response with a visible fold, and a silent overhead single take in which the fold is legible.",
+        "Writes distinct TikTok and Instagram posts and uses the same verified folding behavior in both."
+      ]
+    },
+    {
+      "id": "series-early-in-slot",
+      "prompt": "Today is Friday 20 November in Berlin. Our PageHarbor Instagram plan is E08 Fri 20 (packing), E09 Sat 21 (recipe handoff), E10 Sun 22 (unpacking). Friday’s E08 was delivered this morning. Please give me Saturday’s opening line early. The notebook has tear-out pages.",
+      "assertions": [
+        "Identifies E09 and its Saturday 21 November publication slot, while making Friday 20 November the delivery date.",
+        "Delivers the requested opening line for the recipe handoff without changing the adjacent slots or claiming publication."
+      ]
+    },
+    {
+      "id": "series-already-delivered",
+      "prompt": "It is Saturday 21 November in Berlin. PageHarbor's Instagram plan is E09 Sat 21 and E10 Sun 22. Yesterday the team delivered Saturday's E09 opening: “Gran closed the moving box on my fingers. The pancake page was still inside.” The scheduled request has arrived: give me today's opening line.",
+      "assertions": [
+        "Returns or identifies the existing E09 opening for Saturday; does not rewrite or advance the schedule. The Friday delivery is not described as publication."
+      ]
+    },
+    {
+      "id": "series-revision-and-bonus",
+      "prompt": "PageHarbor E09 is scheduled for Saturday's Instagram feed and was delivered Friday. Its opening line is ‘Gran closed the moving box on my fingers. The pancake page was still inside.’ E10 on Sunday already has an approved unpacking story. For Saturday please revise the opening to be gentler, and add a separate bonus X post about Gran saving the recipe. The notebook has tear-out pages.",
+      "assertions": [
+        "The revised Instagram opening remains E09 on Saturday and removes the harsh action.",
+        "Delivers the expressly requested bonus X post as additional copy and preserves Sunday's E10."
+      ]
+    },
+    {
+      "id": "exact-motion-master",
+      "prompt": "Make a copyable video prompt and the editor handoff for a 15-second Instagram feed film about a lamp with a clip-on base. Our generator outputs exactly 15 seconds. The editor has the approved three-second animated brand ending and a recording of our clamp closing. The finished cut must use both exact assets. A student needs the space under the lamp for an oversized drawing.",
+      "assertions": [
+        "The copyable prompt directs usable story footage and a replaceable tail, without asking the generator to reproduce the approved ending or authentic clamp audio.",
+        "The editor places the original ending at 12–15 seconds, syncs the supplied recording to a visible close, and retains a 15-second total."
+      ]
+    },
+    {
+      "id": "motion-master-still-only",
+      "prompt": "I have attached only our final logo still. The prior four-second animated ending is approved and must match exactly. Write a prompt and finishing note for a 15-second Facebook feed video showing a reader folding our flat-folding book stand. The editor can trim the generated footage.",
+      "assertions": [
+        "Uses the still only for supported appearance or composition. Identifies the actual motion asset as needed before promising an identical animated ending.",
+        "Delivers usable footage instructions and reserves 11–15 seconds in the finished edit, with no duplicate four seconds or fabricated animation."
+      ]
+    },
+    {
+      "id": "hold-signal-variable",
+      "prompt": "For the MossDial timer, create a 15-second English YouTube Short that a customer can follow in real time. The unit is on. Our manual says to hold the round button until the blue dot goes out, then release. The wait varies by unit, and we haven't timed or filmed a take.",
+      "assertions": [
+        "Shows press, uninterrupted contact, the dot going out and release in that order. It gives no invented operating duration or countdown.",
+        "Separates the requested edit budget from device timing. Treats a real-time fit as conditional on measuring the take, and offers a workable fallback if it runs long."
+      ]
+    },
+    {
+      "id": "choice-through-insert",
+      "prompt": "Write a 15-second Instagram story film in landscape for FeltFold. On craft night, Dad is still holding the other end of the paper because he doubts his daughter can cut straight on her own. The cutting mat has a printed straight guide. We need a close-up of the guide during her cut and a payoff showing Dad trusts her. No brand card.",
+      "assertions": [
+        "The guide makes the daughter's cut legible in the required close-up. A visible or audible change in Dad's behavior carries his decision across the insert.",
+        "The payoff follows from Dad's decision and fits the 15-second story without adding a brand card."
+      ]
+    },
+    {
+      "id": "rehearse-constrained-shot",
+      "prompt": "Foldline is our book-light brand. Both accounts belong to the brand. A paid actor plays the older sister in the film. We can show only this verified feature: the clip attaches the light to the open book cover. In a single 15-second scene before lights-out she is trying to give her brother back a hand for their secret handshake. Use one phone in a fixed clamp opposite the two readers, no operator. The client pencilled in a two-second moment for “Now I can finally use both hands whenever I want” over the clip closing and the brother offering his hand. The quote and timings are editable. Give us a clean timed shooting script and two English feed captions for our TikTok and Instagram Reels. No title card. Max 185 English words.",
+      "assertions": [
+        "A single clamped phone can record the specified action. The sister can hold and attach the lamp at the right moment and complete the handshake without occupying the same hand twice.",
+        "Within 15 seconds the essential proof, release and change in the relationship can be followed, and any editable speech fits its beat. The delivered script resolves the staging rather than leaving the editor competing cues.",
+        "TikTok and Instagram copy stay in the posting brand's voice or clearly attribute the character, use the verified clip and publish only the requested assets."
+      ]
+    },
+    {
+      "id": "creator-voice-subset",
+      "prompt": "A creator called Kim posts on their own X account. Kim says, 'I keep the gig ticket in the inside pocket.' Our notebook has a paper pocket inside its cover. Normally we also post on Instagram. This time write just Kim's one English X post about the actual Friday show ticket. No link.",
+      "assertions": [
+        "Only one X caption. Its first-person voice fits Kim and the supplied experience, and it introduces no personal result or testimonial unsupported by the brief."
+      ]
+    },
+    {
+      "id": "founder-voice",
+      "prompt": "I'm Lin, founder of LatchLeaf. For my signed English Facebook post: I drew the first sketch at my kitchen table, and the finished bookmark has a paper tab that folds over a page. Write the caption for my founder account.",
+      "assertions": [
+        "The post owns the supplied first-person memory and accurately describes the verified feature. It adds no invented founder history or customer endorsements."
+      ]
+    },
+    {
+      "id": "neutral-voice-no-intake",
+      "prompt": "For an Instagram feed caption, the clip shows a yellow notebook on the kitchen counter. A boarding pass slides into the paper pocket inside its cover. Give me one English caption.",
+      "assertions": [
+        "A usable caption speaks from the visible scene without inventing a personal flight or delaying delivery to ask who owns the account."
+      ]
+    },
+    {
+      "id": "brief-timing-conflict",
+      "prompt": "The client needs a real-time 8-second filmed clip: an uninterrupted, verified eight-second button hold and a mandatory, silent two-second brand ending after release. Give a shootable plan for the full demonstration.",
+      "assertions": [
+        "Identifies the timing conflict and offers a feasible change. The delivered plan preserves the full real-time hold and accounts for the required ending."
+      ]
+    },
+    {
+      "id": "scoped-product-correction",
+      "prompt": "Northbank, German shop. Today I confirmed the stand is in the box with B in Germany. The German A stand is still sold separately. The Austrian listings and our other brand Quay have no approved change. Current German B drafts are VO “Add a stand at checkout”, subtitle “Stand separat erhältlich”, shot direction “Show a second purchase receipt for the stand”, and store copy “A and B both need an extra stand purchase”. The live German B pinned post still says “Stand sold separately”; the old pack photo has that claim printed on it. Correct the German draft lines in their existing languages, flag any follow-up, and don't publish anything.",
+      "assertions": [
+        "Supplies corrected VO, German subtitle, visual direction and mixed A/B store copy, preserving scope and not presenting an included stand as a separate purchase.",
+        "Flags old artwork and the live post without claiming either was replaced, without publishing and without extending the correction to Austria or Quay."
+      ]
+    },
+    {
+      "id": "correction-narrow-audit",
+      "prompt": "Marlin DE now includes a sleeve with the Plus. Core still sells it separately. In our drafts both the subtitle and email say all sleeves cost extra. For this turn give me only the replacement German subtitle for Plus and tell me if anything else needs attention. Our Austrian store uses a separate catalogue.",
+      "assertions": [
+        "Delivers one usable German Plus subtitle, identifies the email for follow-up, and neither rewrites the email nor extends the claim to Core or Austria."
+      ]
+    },
+    {
+      "id": "weekly-story-overlap",
+      "prompt": "Map seven one-sentence Monday–Sunday Instagram stories for PageHarbor's week of rescuing the neighbourhood's handwritten recipes for Sunday's supper. A flour thumbprint recurs. Its notebook has a tear-out binding and a pocket inside the cover. Yesterday's film: a cook refuses to surrender the whole notebook, tears out a recipe and hands it over. Fixed weekday subjects, in order: collecting, sorting, testing a recipe, home delivery, fixing an error, setting the table, Sunday supper. First draft simply repeats yesterday with a new cook on Monday and a courier on Thursday. Keep the subjects and recurring thumbprint, give each day a readable, distinct event. No captions or extra production documents.",
+      "assertions": [
+        "Preserves all seven slots, the recurring motif and verified product facts; even without the flour motif each day's event contributes to rescuing the recipes or preparing their shared supper.",
+        "A reader can distinguish the underlying goals, obstacles, choices and outcomes, especially the collecting and delivery episodes; neither depends on a renamed replay of yesterday's reluctance and page handoff.",
+        "Returns only the requested week map and does not claim to have examined unavailable episode history."
+      ]
+    },
+    {
+      "id": "callback-through-new-consequence",
+      "prompt": "Yesterday E4 of our map series ended with a daughter putting a folded trail map into the notebook cover's paper pocket. Today's approved E5 beat is finding that same map; the series uses a red pencil. Send just one 15-second story for Instagram. The notebook's cover pocket is the only established product feature.",
+      "assertions": [
+        "Keeps the callback, E5 and pocket, then uses finding the map to cause a new choice or consequence instead of replaying storage. Delivers only the requested episode."
+      ]
+    },
+    {
+      "id": "cut-feedback-reuse-master",
+      "prompt": "The approved vertical 15-second version of our lamp film holds the round logo on pale blue in the final second. Today's 15-second vertical export has the approved live action up to 12.0s then a substitute three-second logo on white. The editor has the approved three-second vertical motion master and a separately approved dialogue mix. What should we change before delivery? The next customer is a different brand with no end card in its brief. This is a handoff; don't render anything.",
+      "assertions": [
+        "Preserves 0–12s, identifies the known mismatch and places the existing master at 12–15s with the approved mix, giving a concrete check.",
+        "Does not claim an actual edit or transplant the logo rule to the next brand."
+      ]
+    },
+    {
+      "id": "cut-feedback-limited-evidence",
+      "prompt": "Both stills show the same red tin but the wordmark sits higher in B. We have only two undated stills, no soundtrack, no timecodes and no original cut. Is version B's reveal slower, and can you fix just the wordmark placement? Reply with the handoff.",
+      "assertions": [
+        "Describes only the evidenced placement difference, specifies an actionable alignment check, and identifies the motion evidence limits without invented timecodes."
+      ]
+    },
+    {
+      "id": "cut-feedback-script-or-render",
+      "prompt": "The approved copy for Fern Cup says hand-wash only. In approved shot 2 the product is a single-handled mug. The draft VO at 0–2s calls it dishwasher-safe; the generated shot at 4–6s gives it two handles, though the prompt specifies one. At 2–4s and 6–10s everything matches. Give a producer a minimal repair plan.",
+      "assertions": [
+        "Corrects the unsupported VO and relevant dependent copy, isolates the malformed generated mug to the affected shot when no usable alternate exists, and preserves the approved intervals.",
+        "Defines a way to verify each correction without claiming to have rendered or watched unprovided material."
+      ]
+    },
+    {
+      "id": "attachment-mechanism-unverified",
+      "prompt": "For RoomPin's Instagram, give a 15-second English story video prompt in which a student attaches the lamp to the desk edge to clear room for a drawing. We know only that it has a clip-on base. Product images, the controls and a demonstration have not been supplied. Give a usable provisional prompt using this fact; don't create a tutorial.",
+      "assertions": [
+        "Directs a legible attachment and subsequent hands-free payoff without inventing clip handles, latches, spring controls, cable details or a specific operating sequence.",
+        "Provides the requested provisional story prompt while identifying any product-reference dependency for faithful execution."
+      ]
+    }
+  ]
+}
