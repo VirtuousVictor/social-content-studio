@@ -74,7 +74,7 @@
       "bytes": 40325,
       "sha256": "b1335e58232931d11e15660f8a265637539662294afaddc48ddef90e25e56ac1",
       "kind": "evaluation fixture",
-      "package_file": "evals/seedance-tvc-cases.json"
+      "package_file": "references/seedance-original-cases.json"
     },
     {
       "source": "seedance-tvc-director/references/ad-hook.md",

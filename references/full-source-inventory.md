@@ -68,6 +68,10 @@ The [source fingerprints](source-fingerprints.json) record SHA-256 over the orig
 | Original material | Location and purpose |
 |---|---|
 | Two TVC exporter scripts | The runtime helpers export [CSV](../scripts/make_content_tables.py) and [XLSX](../scripts/make_content_excel.py). The [archival records](source-auxiliary-records.json) preserve both original scripts in full as text. |
-| Seedance evaluation set | [31 original cases](../evals/seedance-tvc-cases.json), including prompts, expected outputs and assertions. The package preserves the original JSON bytes. For a manual evaluation of the fused package, use its root skill name in place of the upstream skill name in each test request. |
+| Seedance evaluation set | [31 original cases](seedance-original-cases.json), including prompts, expected outputs and assertions. The package preserves the original JSON bytes. Use the [integrated evaluation](../evals/seedance-tvc-cases.json) for a single-skill trial. Only the invocation is rewritten within each case prompt. |
 | 12 standalone UI metadata files and one repository ignore file | The [archival records](source-auxiliary-records.json) preserve each file in full as UTF-8 text with original line endings. |
 | Original MIT license from TVC Director | [License notice](../licenses/TVC-DIRECTOR-MIT.txt), byte-identical to its source. |
+
+## Second full-text edition
+
+[Revisions and index](source-revisions.md) records the second snapshot of the same 13 sources. All 25 modified files and all 13 additions are printed verbatim. The 46 identical files link to the first edition. [Source editions](source-editions.json) records 84 exact byte digests. No external skill directories are needed. Run `python -B scripts/verify_sources.py` in the package root to reconstruct and verify both editions in memory. Archival examples are source material. [Workflow selection](workflow-map.md) and [current production rules](production-constraints.md) determine the deliverable.

@@ -21,3 +21,15 @@ Use once when starting a new product. Fill from conversation and supplied eviden
 | Claims, safety, legal, or brand restrictions |  |
 | Cadence or recurring theme, if any |  |
 | Open questions that affect accuracy |  |
+
+## Editorial examples
+
+Use existing evidence, only for this brand and purpose. No new intake round is needed. Keep dated corrections in the project record when authorized. Distinguish confirmed preferences from experiments.
+
+| Applicability | Source or version and date | Confirmed observation | Transferable choice | Next check |
+| --- | --- | --- | --- | --- |
+| Accepted example, including market, series, placement and speaker | | | | |
+| Rejected example and stated reason in the same scope | | | | |
+| One-off exception or superseding instruction, with effective scope | | | | |
+
+Use the [series and feedback guidance](../../references/series-and-feedback.md) for a recurring delivery. A separate account, product family or placement needs its own evidence.

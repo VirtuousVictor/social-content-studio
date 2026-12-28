@@ -1,6 +1,6 @@
 {
   "skill_name": "social-content-studio",
-  "version": "1.4.1",
+  "version": "1.5.1",
   "run_instructions": [
     "Use a fresh conversation for each case. Load the candidate skill, then give the agent only the prompt field as the user request. Use only the supplied fictional facts. Each case stands alone.",
     "Keep the actual reply. An independent reviewer evaluates each assertion on the delivered wording and shot timings, marking pass or fail with a short excerpt or timecode. An unanswered clarification may be the correct deliverable.",

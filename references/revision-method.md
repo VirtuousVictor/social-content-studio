@@ -46,3 +46,17 @@ Specify a visible or audible acceptance check. When the user singles out a succe
 Summarize the interpretation, concrete proposed action, what stays, what changes, and what still needs approval. For external client wording, acknowledge the concern and describe the fix without exposing internal doubts. Track version, owner, deadline, and unresolved risks.
 
 For a client-facing reply, phrase interpretation as a working understanding rather than a claim about hidden intent. A concise pattern is: “I understand the concern as [observable issue]. I suggest [specific craft change], which keeps [approved element] while addressing [concern]. Please confirm [only the decision that blocks execution].” Prefer “this change affects…” to “we can't do that”; propose an alternative when a requested revision would harm the agreed story, product truth, or continuity.
+
+## Group scenes and product surfaces
+
+For a shared workspace or meal, read the appropriate [ensemble continuity section](complete-professional-source-library.md#src-seedance-tvc-director-references-ensemble-continuity-md). In the replacement direction, fix the camera side and surface shape, identify near and far positions, then carry each person's eyeline, reach and visible hand back to their seat. Leave a clear view of the product. Change the layout only as much as the requested coverage requires.
+
+Distinguish the approved pack from the surfaces around it. In a food-sharing shot, specify a plain, low-reflection table free of invented patterns, added logos or distracting props. Preserve the product's real markings and any approved set dressing. A blanket ban on logos could erase the very mark the client approved. Carry these constraints into the shot instruction the crew will actually use. Recheck matching wides, inserts and overheads.
+
+## Return the edit to the approved master
+
+For timing, grid or audio repairs follow the [production handoff](production-constraints.md#voice-evidence-and-partial-changes). Identify which line, shot, file version or master interval receives the change. Leave every unprovided original intact and distinguish proposed edit times from observed ones. For an isolated line requested without explanation, preserve the mapping internally.
+
+## Carry forward the reason for a return
+
+After a factual correction or creative rejection, identify the shared cause only where supported. Separate a one-time choice from a standing preference. For example, an unreadable unit in a small export calls for another actual-size check on that layout. It does not justify banning that typeface across unrelated brands. Apply the [scope and feedback rules](series-and-feedback.md) if the project keeps a record. For [static revisions](static-editorial.md#prove-it-after-export), inspect the changed artwork and affected crops again. For platform copy, check the requested edits and read the untouched approved clauses back against the original.

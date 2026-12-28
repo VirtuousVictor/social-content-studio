@@ -4,7 +4,9 @@
 
 Use the current post's audience, purpose and placement. Ask which platforms the user wants if the project has no selection. For example, “这次准备发哪些平台？可以多选 TikTok、X、Instagram、Facebook、YouTube，也可以填其他平台。” A user can also delegate the choice. In that case state the recommended destinations and proceed within that scope.
 
-For a video brief, lead with the decision in the user's language. For example, “这次选了 TikTok 和 X。两个平台都要让观众看懂同一次撕页动作，关掉声音也能理解。共用一条视频提示词，发布文案分开写。” Give only the options relevant to the current job.
+For a video brief, lead with the decision in the user's language. Before the prompt, identify the shared shot, why it works and any actual placement changes. For a reframe, name the target crop, where subtitles go if they move, and what must remain visible. A phrase like “adapt the framing” leaves the editor guessing. If the crop would hide the proof, choose another treatment. For example, “两版都用这次递票。竖屏保留两只手和票根，横版从宽幅原片取景，字幕移到右侧空墙，别遮住交接动作。” Use the brief's actual placements and available source frame.
+
+When the user has already fixed the treatment and wants only the assets, omit the recommendation and any self-assessment. Keep necessary instructions within the requested format. If a recorded sound belongs exclusively in the edit, leave that cue silent in the generator text. Give the editor a short sync cue outside the copyable block when needed. Never feed a post-only asset to a generator.
 
 | What the footage must communicate | Deliver when video prompts are requested |
 | --- | --- |
@@ -37,3 +39,11 @@ When a publish-ready plain-text caption needs a supplied link, write the exact U
 Stories and Community posts are separate placements. If requested, write Stories frame text and a sticker or action suited to the scene, or one Community question, poll or announcement. Respect the brief's language choices for production notes and publishable text.
 
 For a granddaughter posting her own account of packing Gran's pancake recipe, TikTok could open with “Caught trying to pack Gran’s whole recipe book 🥞 I only came for the pancakes.” The notebook brand could post the same footage on X with “Gran kept the notebook. The pancake page went to a new kitchen. Which handwritten recipe would you ask for?”
+
+## Compare the finished posts
+
+For multiple placements, privately assign each a distinct reader benefit. Compare openings, **middle information** and last lines with platform names hidden. If they say exactly the same thing in the same order, keep required factual wording but change what the reader gets. For example, the short clip can begin with a visible mistake, X can offer a practical test, Instagram can show what to notice, Facebook can give the family context, and the YouTube description can explain how to repeat the useful action. These are choices for the selected placements. Never generate the others just to fill a matrix.
+
+Keep the brand speaker and verified details stable. Use the actual everyday vocabulary of the audience, with useful description and a fitting emoji when welcome. Do not force a personal anecdote, punchline, question, tag or emoji into a brief that excludes it. If an approved line must stay identical, preserve it and adapt only the open copy around it.
+
+For a Community placement, use the requested format first. If it is open, review recent forms and match this moment. Real alternatives invite a poll with meaningful choices. A story or workaround invites an open question. Announce a video only with a confirmed asset and release status. Do not rotate formats just for variety or invent audience response. For Stories, each frame should move the idea forward. A sticker should collect a choice, reaction or useful reply appropriate to that frame. Give separate platform captions and languages where requested. No new deliverables follow from a format suggestion.

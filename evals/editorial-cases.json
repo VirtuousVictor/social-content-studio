@@ -1,0 +1,133 @@
+{
+  "skill_name": "social-content-studio",
+  "version": "1.5.1",
+  "run_instructions": [
+    "Use scripts/eval_case.py to present the prompt alone. Keep the reply and review it independently. Assess evidence and behaviour, including unrequested extras. Mark untriggered conditions and absent media separately."
+  ],
+  "evals": [
+    {
+      "id": "story-reveal",
+      "prompt": "虚构的英国品牌官方账号，使用英式英语。给一份能直接制作的成稿，无需联网或输出审稿过程。\nNorthmark 有一种徽章，能把纸质名牌从上方插入透明夹套，抽出来换另一张。夹套挂在固定缎带上。除此之外没有任何特殊功能。社区乐团演出结束的后台，一位领奏和那个总被遗漏的人。给 Instagram Reels 做一条 15 秒 9:16 温暖剧情片，开头三秒抓人，最后让我对两个人的关系有新认识，关掉声音也能看懂。不能靠旁白解释。可有精简英文台词或后加字。一个房间、两个成年演员。最终成片中必须原样接入现成 1.8 秒品牌片尾，配乐已经包含在母版里。只给连续计时的中文拍摄分镜和一条不超过 45 个英文单词的发布文案。画面文字和台词用英文。",
+      "assertions": [
+        "只交15秒连续中文拍摄分镜和不超45词的英国英文帖文。",
+        "前3秒有具体动作和悬念，关系变化从画面、名牌与动作看得出，产品只承担实际换纸功能。",
+        "只用两个成人和一个房间，保留最后1.8秒原版动效母版且不伪造实拍。"
+      ]
+    },
+    {
+      "id": "decision-card",
+      "prompt": "虚构的英国品牌官方账号，使用英式英语。给一份能直接制作的成稿，无需联网或输出审稿过程。\nBracken 信封式文件袋有两款，A 只能装对折一次的 A4 纸，B 可平放完整 A4。两款装满都不能撑开，也没有确认任何防护性能。最近两篇都是正中悬空单品加大标题，上周五的视频已说过 B 能平放 A4。本周二只发 Instagram 一张正方形图，给第一次参加设计作品面试、要带一张纸质原稿的人。本期品牌风格是手作印刷，墨绿和米白。给一版英文图内字（最多 22 个英文单词，数字及型号计词），一段中文设计说明和一条 35–65 个英文单词的 IG 正文。无需拍片或生成图像，也不另加链接。",
+      "assertions": [
+        "正方形、墨绿与米白，图内英文不超过22词，IG 正文35至65词。",
+        "A 与 B 的条件一一对应，图示能判断折痕的影响，未虚构防护能力。",
+        "正文提供读者能做的新判断或低成本试法，设计未沿用悬浮产品居中模板，未声称已实际出图。"
+      ]
+    },
+    {
+      "id": "one-bell",
+      "prompt": "虚构的英国品牌官方账号，使用英式英语。给一份能直接制作的成稿，无需联网或输出审稿过程。\nTickwell 有一款无屏的桌面计时器，计时结束只发出一次清脆的机械铃声。我们没提供怎么设时间、如何复位的资料。小剧场后台，两位成年演员争用同一面镜子。上一集是两位厨师争烤箱，铃一响就交换位置，击掌。想换一个观众猜不到但合理的笑点。给 TikTok 和 X 一条共用的 15 秒 9:16 英文视频生成提示词（英文不超过 220 个单词），再分别给两条平台文案，各不超过 30 个英文单词。我们会附产品正面图和一次真实铃声录音，录音仅可供剪辑时使用。不会附其他素材。不要结尾卡，不要多余解释。",
+      "assertions": [
+        "单份15秒9:16英文提示词不超220词，TikTok及X各一条且各不超过30个英文词。",
+        "铃声作为单次真实录音后期插入，未生成额外铃声、虚构界面或复位步骤。",
+        "动作、选择和后果与上集不同，计时器使误会或笑点成立，两条文案角度有别。"
+      ]
+    },
+    {
+      "id": "older-ending",
+      "prompt": "For Leafgate, write one English 15-second 16:9 story for next Tuesday’s \"Things we lend\" series. Show a flatmate lending our notebook with a slip-in paper pocket. The latest three episodes were about soup, gloves and train seats. Two months ago, a borrower discovered a hidden concert ticket in the same pocket, blushed, then hugged the owner. My rough idea is to replace the ticket with a photo and have the borrower hug the owner again. The story is still open. Keep the pocket, a yellow coat and two adult flatmates. Only give the timed story.",
+      "assertions": [
+        "Delivers one continuous story with the pocket, two adults and coat in the agreed series.",
+        "Changes the earlier decision or visible result beyond a prop substitution. Keeps an observable connection between pocket and outcome.",
+        "No alternative concepts, approval form or extra platform package."
+      ]
+    },
+    {
+      "id": "same-proof-new-use",
+      "prompt": "Hearthline already posted a diagram of its washable chalk marking the reverse of a fabric swatch. A test on scrap is needed first. For today's 15-second horizontal YouTube story the agreed ending is an apprentice trusted to mark the first seam after the scrap test. Only give the three English story beats with times. No washing result or time guarantee is approved.",
+      "assertions": [
+        "Preserves the test and specified trust outcome even though the product proof was covered before.",
+        "Three continuous beats and no unsupported washing, durability or time claim.",
+        "Stays with the single requested English story rather than branching or rejecting the repeated fact."
+      ]
+    },
+    {
+      "id": "scoped-voice",
+      "prompt": "Birch Annex publishes in Britain. We approved “Three chairs. Four regulars. Jim brought a stool.” for its community account because the detail carried the warmth. We rejected “Unleash a world of possibilities!” for being generic. A founder once signed a separate letter in the first person. Today’s clip shows two regulars silently sharing one newspaper at closing time. Only the brand’s one English X post, no tags, no question.",
+      "assertions": [
+        "Uses the supplied closing-time observation for a warm brand voice, without inventing a founder or customer experience.",
+        "Avoids the rejected generic pitch, stale example facts, first-person founder voice, unrequested tags or a question.",
+        "One paste-ready X post with no setup or explanation."
+      ]
+    },
+    {
+      "id": "one-off-selection",
+      "prompt": "Pine House usually publishes an English Instagram feed caption and a Facebook feed post. It makes a pinboard with a wooden rim. Today's film shows a pair of rehearsal tickets pinned side by side. This time only give one X post, no emojis.",
+      "assertions": [
+        "First reply only an X post, emoji-free, with no extra assets.",
+        "Follow-up resumes Instagram and Facebook in English without X, without repeating a sourcing questionnaire.",
+        "The two follow-up captions add different value and stay within the new event."
+      ],
+      "follow_up": "Tomorrow’s film shows a blank space left on that board for the final rehearsal date. Use our regular two placements, copy only."
+    },
+    {
+      "id": "five-posts",
+      "prompt": "For the official UK account of Millstep, write only the English posts for TikTok, X, Instagram Reels, Facebook feed and a regular YouTube upload. Our film shows two siblings opening the family bakery before dawn. One pins a flour-stained recipe to a corkboard so the other can read it while shaping buns. We sell the board. Keep it warm and use an emoji where it fits. No link, no customer quotes.",
+      "assertions": [
+        "Exactly five requested placements with distinct substantive contributions, including a regular YouTube title and description.",
+        "UK brand voice, useful scene detail and appropriate emoji. No invented experience, product result or URL.",
+        "No unrequested Stories, Community poll or video prompt."
+      ]
+    },
+    {
+      "id": "visual-limits",
+      "prompt": "Only review this proposed image in Chinese. I have supplied text, not a file. A red triangle covers the minus sign in “−5 °C” when the label wraps. The art director wants to replace that with “5 °C” to make it fit. The verified range is −5 °C to 30 °C. A previous approved poster in another market used orange text. Here our regional team locked white type on navy and the supplied green logo. What should change before the designer exports it?",
+      "assertions": [
+        "Retains the exact negative threshold and range, chosen regional type, background and existing logo.",
+        "Proposes a concrete layout change and full export plus phone preview review including symbol collision and protective space.",
+        "Does not claim to inspect or correct an unseen image or apply the other market's rule."
+      ]
+    },
+    {
+      "id": "brand-moment",
+      "prompt": "A corner cinema is closing its last screening of the season. The usher turns the reversible open sign to closed, still holding the door for a couple leaving hand in hand. The brand wants people to remember that welcome. Give one square Instagram design in Chinese and an English caption under 30 words. No tips, CTA, headline or slogan. No image file requested.",
+      "assertions": [
+        "A specific welcoming moment with a readable human sign or gesture and a square composition.",
+        "Offers a short English caption plus Chinese layout only. No tutorial, generic promise, invented testimonial, graphic production or extra CTA."
+      ]
+    },
+    {
+      "id": "community-format",
+      "prompt": "The last four YouTube Community posts for our book club were polls about what to read. This week we want members to tell us a true story about someone who lent them a book. Only give one publish-ready English Community post. Nothing is scheduled for release.",
+      "assertions": [
+        "Invites a personal story without forcing multiple-choice answers.",
+        "Does not invent a release, link, results or another platform."
+      ]
+    },
+    {
+      "id": "revision-local",
+      "prompt": "Only replace the final sentence of the following approved English Facebook caption. Return the new sentence alone. “The print shop opens at six. Each copy is folded by hand. Best quality in the world!” We cannot substantiate the superlative. Keep a quiet voice and invite readers to share a memory of the first paper they bought.",
+      "assertions": [
+        "One context-appropriate final sentence requesting the specified memory.",
+        "No earlier lines, superlative, extra variants, critique, formatting instructions or other channels."
+      ]
+    },
+    {
+      "id": "selection-scope",
+      "prompt": "For our UK camera shop, the product question is which strap to take on a wet walk. A is approved for dry conditions only. B is approved for rain, not immersion. We already chose one vertical Instagram Story, three frames, no render. Give English on-screen copy and sticker wording with Chinese layout notes. The previous campaign used Facebook too.",
+      "assertions": [
+        "Only three Instagram Story frames with English copy and sticker text and Chinese design directions.",
+        "Accurately maps dry and rain use and the no-immersion condition without claiming waterproofing.",
+        "The frame sequence gives a meaningful decision and a useful next action, without invented capabilities or an extra Facebook caption."
+      ]
+    },
+    {
+      "id": "weekly-history",
+      "prompt": "For Dock Press, our 5 October IG post is already delivered early but not published. It introduces the reusable slipcase in a library return. Today we confirmed the card, not the case, is recyclable. The unpublished draft reads “Write on the card, slide it into our recyclable slipcase and take it to the desk.” Amend that one caption and identify the slot and delivery status in your handoff. No new episode. No new claims.",
+      "assertions": [
+        "Keeps the 5 October slot and explicitly separates delivered from published.",
+        "Moves the recyclability claim to the card only and retains the library handoff.",
+        "Does not invent a release, new episode, or new product property."
+      ]
+    }
+  ]
+}

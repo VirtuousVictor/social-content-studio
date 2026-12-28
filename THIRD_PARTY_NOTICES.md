@@ -9,3 +9,5 @@ This distribution incorporates three upstream MIT-licensed projects. Include the
 | [TVC Director](https://github.com/Ethanxwang/tvc-director) | Cinematography, storyboards, toolkit overviews and production references | [Copyright (c) 2026 Ethan Wang · MIT](licenses/TVC-DIRECTOR-MIT.txt) |
 
 Project integration and additions are licensed under the [MIT License](LICENSE). The [source inventory](references/full-source-inventory.md) maps each source module to its location in this distribution.
+
+The [second edition](references/source-revisions.md) preserves the locally available revisions of these same source families, separate from the original snapshot. The local capture date does not identify an upstream release. The original notices and first-edition texts remain included.

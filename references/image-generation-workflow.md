@@ -49,4 +49,8 @@ Color/material: <only if specified or materially useful>
 Text (verbatim): "<exact copy>" (if needed)
 Constraints: <invariants and required elements>
 Avoid: <likely failure modes>
-``` 
+```
+
+## Social artwork
+
+Follow the [static editorial check](static-editorial.md) for image-led posts and the [post-export inspection](static-editorial.md#prove-it-after-export) for finished artwork. A brief with established permission for recurring images can include rendering in scope. Do not infer that permission for a different project, a text-only request or publication.

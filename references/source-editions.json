@@ -1,0 +1,596 @@
+{
+  "snapshot": "local-2026-12-23",
+  "algorithm": "SHA-256",
+  "source_count": 84,
+  "source_bytes": 437063,
+  "files": [
+    {
+      "source": "multi-model-router/SKILL.md",
+      "bytes": 936,
+      "sha256": "a3f007d1971153a3bc111323a3bdad0155238023f5f5b1f44449d2d0f327ebd7",
+      "edition": "revised",
+      "location": "#rev-multi-model-router-skill-md"
+    },
+    {
+      "source": "multi-model-router/agents/openai.yaml",
+      "bytes": 222,
+      "sha256": "d0edd301506913940bb0d7efa32c64b3b3321d95be15621e2c4a8398ff3b55c3",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "multi-model-router/references/router-gate-patterns.md",
+      "bytes": 1747,
+      "sha256": "f319321cb92aa17114fff783db3b4d0103c3db3300cea3bf324266228d194022",
+      "edition": "revised",
+      "location": "#rev-multi-model-router-references-router-gate-patterns-md"
+    },
+    {
+      "source": "seedance-tvc-director/SKILL.md",
+      "bytes": 1370,
+      "sha256": "334580d758310bee7de63b501077fb6d237e9ef447b9d890661ab9a80bb58060",
+      "edition": "revised",
+      "location": "#rev-seedance-tvc-director-skill-md"
+    },
+    {
+      "source": "seedance-tvc-director/agents/openai.yaml",
+      "bytes": 359,
+      "sha256": "6b8654cfc37cd4d723f9eaf8f39df729a832abd2e8121817652728d80b911b89",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "seedance-tvc-director/evals/evals.json",
+      "bytes": 40325,
+      "sha256": "b1335e58232931d11e15660f8a265637539662294afaddc48ddef90e25e56ac1",
+      "edition": "unchanged",
+      "location": "seedance-original-cases.json"
+    },
+    {
+      "source": "seedance-tvc-director/references/ad-hook.md",
+      "bytes": 5136,
+      "sha256": "c741b7d94fa4baeb3d6250e2ce8a7504730756f0bb7b135ef57dc115422ee33a",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-ad-hook-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/brief-and-concept.md",
+      "bytes": 2744,
+      "sha256": "46f7ea279f729687d199a84669ab73ca3642f1548d421381a6b1fca9b7ccf5e8",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-brief-and-concept-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/casting-and-beauty-direction.md",
+      "bytes": 3740,
+      "sha256": "da25a9c9019c7b2d5cd8bd8974e8e3ab81f78d334f04bcd201d77abc93ee1a26",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-casting-and-beauty-direction-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/delivery-and-qc.md",
+      "bytes": 14797,
+      "sha256": "9ec995e8aa7499d612ac6cc14235deca5f245213eaeba9c20fd9231080c979c1",
+      "edition": "revised",
+      "location": "#rev-seedance-tvc-director-references-delivery-and-qc-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/direction.md",
+      "bytes": 19038,
+      "sha256": "d320ad4db3f72a2a0aa484a3b4310c0e8cc8b4685d3aa40f8b7239fd288d60c8",
+      "edition": "new",
+      "location": "#rev-seedance-tvc-director-references-direction-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/ensemble-continuity.md",
+      "bytes": 5598,
+      "sha256": "a44c4cf570a53c2f01ce82c4711a9b89550bacceb733d589f6500a8825a77146",
+      "edition": "revised",
+      "location": "#rev-seedance-tvc-director-references-ensemble-continuity-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/examples.md",
+      "bytes": 2364,
+      "sha256": "90f25d7fb27eb3974607b4c4c41da80140c4ec3f1329f995c1ffe5388678f817",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-examples-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/food-flavor-direction.md",
+      "bytes": 4462,
+      "sha256": "4cda2b8c9e3b039d732354068606018b05bee506d4d69be89bca28373496bd78",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-food-flavor-direction-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/generation-modes.md",
+      "bytes": 9324,
+      "sha256": "6c4fc2310c986d37d4cc3a7685e0f29d6646dfe7b95aa7ad397dcc8dbef1668e",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-generation-modes-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/model-and-segmentation-routing.md",
+      "bytes": 5767,
+      "sha256": "2b3e79c7cac601c9e3f3e33293cbfd307647cfe4861c1d3673982993019184ca",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-model-and-segmentation-routing-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/pacing-and-shot-density.md",
+      "bytes": 6016,
+      "sha256": "8376f76b5ddfb858562bc1a49e12c36f7cbda979ea90cb1cebb526855550b146",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-pacing-and-shot-density-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/product-actions.md",
+      "bytes": 3887,
+      "sha256": "2a47522694c1721e2b069cc928e7088f717bda568f8142e5282d6fd4dc36c46e",
+      "edition": "revised",
+      "location": "#rev-seedance-tvc-director-references-product-actions-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/scene-progression.md",
+      "bytes": 11688,
+      "sha256": "ca01eb52a33d81d052230abe47f3f224e44b8ebee2d4976f5d830f405c3b4e50",
+      "edition": "revised",
+      "location": "#rev-seedance-tvc-director-references-scene-progression-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/seedance-2-5-prompting.md",
+      "bytes": 11355,
+      "sha256": "ae8e170406abb9a9e230ed2452e8b10b16627f60cd310b553988a55d6d16d3bf",
+      "edition": "revised",
+      "location": "#rev-seedance-tvc-director-references-seedance-2-5-prompting-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/shot-handoffs-and-sound-bridges.md",
+      "bytes": 7128,
+      "sha256": "fd4f3b7bec5af1a0708b1c78110a0b40245e49418132c28bf8ab5b81a50dab74",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-shot-handoffs-and-sound-bridges-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/tvc-structure.md",
+      "bytes": 8463,
+      "sha256": "c3727bb6b7bcc3f452e291cc5920a736d0ba7f5949f82aaab08ea8b97ccc90ea",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-seedance-tvc-director-references-tvc-structure-md"
+    },
+    {
+      "source": "seedance-tvc-director/references/voiceover.md",
+      "bytes": 9564,
+      "sha256": "2df719650f5abd4283d13404b22dd103d435901433a57fa798df1663da8420f8",
+      "edition": "revised",
+      "location": "#rev-seedance-tvc-director-references-voiceover-md"
+    },
+    {
+      "source": "tvc-ai-director/SKILL.md",
+      "bytes": 1338,
+      "sha256": "75e018500f07cf1b5a6d543f332942246f0648fe90dfff36dc6939b7ed25f8e0",
+      "edition": "revised",
+      "location": "#rev-tvc-ai-director-skill-md"
+    },
+    {
+      "source": "tvc-ai-director/agents/openai.yaml",
+      "bytes": 195,
+      "sha256": "7dd6d57714ceef3ac4da23113eb55e694d5e042d5d2044a5ff5dc64911f6c370",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/ai-prompt-template.md",
+      "bytes": 177,
+      "sha256": "8c54d736f804017cd418540e0eca0033b88a771ab3b6019e97fff3d6b898916e",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-ai-prompt-template-md"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/brief-template.md",
+      "bytes": 399,
+      "sha256": "b920a408b786445c2caa89873d5c6591f86a7850bb87d30fab665736b962355d",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-brief-template-md"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/director-treatment-template.md",
+      "bytes": 272,
+      "sha256": "9887fdcdf8dc05ee207b5abda4c917e6eb44b78b11ddeea1ef87afb6ced76c8b",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-director-treatment-template-md"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/editing-template.md",
+      "bytes": 290,
+      "sha256": "ce87e58c199d20f0c49889b819ded52dcea8098229667e6b04d12af2a84aad4e",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-editing-template-md"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/ppm-template.md",
+      "bytes": 423,
+      "sha256": "c3f8c0efbbc95732c73be9264557d12b50db1e5d5d3682eb891a95a1ff8961c9",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-ppm-template-md"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/proposal-template.md",
+      "bytes": 252,
+      "sha256": "9d2517d0c30c2379c1182cf063631861bf46d32b582a01cc1b51a86e02218c13",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-proposal-template-md"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/review-template.md",
+      "bytes": 222,
+      "sha256": "94648f25c9a89ddf893ca1db5afc7250ae9d0cafad202916e4c8702edaf3e006",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-review-template-md"
+    },
+    {
+      "source": "tvc-ai-director/assets/templates/storyboard-template.md",
+      "bytes": 268,
+      "sha256": "dc043d268c62e82571293c3d87e0a87d5e9c5b695f5e7078877058d14e6663b4",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-assets-templates-storyboard-template-md"
+    },
+    {
+      "source": "tvc-ai-director/references/category-playbooks.md",
+      "bytes": 2425,
+      "sha256": "8b2ff93b1f7c826d73099737bfed229643d37a8aa5af5925f28f35bb5571cc52",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-references-category-playbooks-md"
+    },
+    {
+      "source": "tvc-ai-director/references/client-communication.md",
+      "bytes": 2026,
+      "sha256": "81451c2564d5c4e55f93bbbb3fc54cbce82d57ecf54803916031511d2617a691",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-references-client-communication-md"
+    },
+    {
+      "source": "tvc-ai-director/references/prompt-style-guide.md",
+      "bytes": 3083,
+      "sha256": "b4fd33000d08ac60e347693e2ec1eed2eb5773c1f390a778d207242b6fbb5e30",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-references-prompt-style-guide-md"
+    },
+    {
+      "source": "tvc-ai-director/references/studio-delivery.md",
+      "bytes": 1936,
+      "sha256": "95ffe55ae2ccf0b1b6399b71eab7f2a2ea847aa7d6c7500a61557437e3972b3b",
+      "edition": "new",
+      "location": "#rev-tvc-ai-director-references-studio-delivery-md"
+    },
+    {
+      "source": "tvc-ai-director/references/tvc-quality-bar.md",
+      "bytes": 2062,
+      "sha256": "73884723e71e92916cac3522236b6c488e6a962073ff5497e08b3e25dbf58879",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-director-references-tvc-quality-bar-md"
+    },
+    {
+      "source": "tvc-ai-director/references/tvc-workflow-map.md",
+      "bytes": 3286,
+      "sha256": "c3cabddfc2b5120cda8ad0818cea00310f25e981e7b9acb95d7914476cbc7100",
+      "edition": "revised",
+      "location": "#rev-tvc-ai-director-references-tvc-workflow-map-md"
+    },
+    {
+      "source": "tvc-ai-director/scripts/make_tvc_excel.py",
+      "bytes": 9105,
+      "sha256": "24cf05aab9aec92713b39f25fc170aea4726697994ac47238d8f57147bf80b32",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-ai-director/scripts/make_tvc_tables.py",
+      "bytes": 1747,
+      "sha256": "92eb28f2cf9bba676b194a80534262c50959e4e02f3a9f6c5e37d61af644fafe",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-ai-production-coordinator/SKILL.md",
+      "bytes": 448,
+      "sha256": "afd8813ede7c132deb6f902df61d2c124edfafd86801617bf00c0fbaa8e75bf1",
+      "edition": "revised",
+      "location": "#rev-tvc-ai-production-coordinator-skill-md"
+    },
+    {
+      "source": "tvc-ai-production-coordinator/agents/openai.yaml",
+      "bytes": 230,
+      "sha256": "c1993cb9a454fa7d2ac5bd3b8fd457b7e992e937ed66ff4f197410e3e020525f",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-ai-production-coordinator/references/deliverables.md",
+      "bytes": 1147,
+      "sha256": "c37919592178309310854b9eb577e20a566b0e2420af82771c7e2196d539fa23",
+      "edition": "new",
+      "location": "#rev-tvc-ai-production-coordinator-references-deliverables-md"
+    },
+    {
+      "source": "tvc-ai-shot-prompter/SKILL.md",
+      "bytes": 591,
+      "sha256": "1bbe682686144abfbc5bdd3b5a32089f07bcff12bfae92021ce2c1deb39de212",
+      "edition": "revised",
+      "location": "#rev-tvc-ai-shot-prompter-skill-md"
+    },
+    {
+      "source": "tvc-ai-shot-prompter/agents/openai.yaml",
+      "bytes": 224,
+      "sha256": "44c87b054175b0ff087e3b82777e7ac88ff83e391905a5361ea9afb92b8f9571",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-ai-shot-prompter/references/deliverables.md",
+      "bytes": 4619,
+      "sha256": "c956640dfb87c53827f7a0d1173c3ec5f572cae96d923f038e7e8a9cc4ea8783",
+      "edition": "new",
+      "location": "#rev-tvc-ai-shot-prompter-references-deliverables-md"
+    },
+    {
+      "source": "tvc-ai-shot-prompter/references/image-prompt-method.md",
+      "bytes": 2317,
+      "sha256": "7f717ba7ffdc15f12d20a04df44c740e828c94f3d010543f2b427d762322adb4",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-shot-prompter-references-image-prompt-method-md"
+    },
+    {
+      "source": "tvc-ai-shot-prompter/references/video-prompt-method.md",
+      "bytes": 9198,
+      "sha256": "80d0baeec4b6a66355096e7aabacf1399d0e0c029677d34c027b1cdcc6d8605f",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-ai-shot-prompter-references-video-prompt-method-md"
+    },
+    {
+      "source": "tvc-brief-strategist/SKILL.md",
+      "bytes": 645,
+      "sha256": "9a6bb5f9374244f0e9fe50ab35f5a4f2158a3a9125f02633821a9a1559c4b75f",
+      "edition": "revised",
+      "location": "#rev-tvc-brief-strategist-skill-md"
+    },
+    {
+      "source": "tvc-brief-strategist/agents/openai.yaml",
+      "bytes": 210,
+      "sha256": "276a8fe99cbd3e6e4dcddbb20aa162f9a2a0133f02ba2c23b9ca75799b48c3a5",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-brief-strategist/references/brief.md",
+      "bytes": 1426,
+      "sha256": "caa7e12d9f76a7d258c6d2047475c5142edc51dd69cf51686665857bf8c46e88",
+      "edition": "new",
+      "location": "#rev-tvc-brief-strategist-references-brief-md"
+    },
+    {
+      "source": "tvc-client-review-interpreter/SKILL.md",
+      "bytes": 444,
+      "sha256": "1b3231cc2a0d499bff4644d4ea57cb39909731cb5b54e714b171ee53f5456b21",
+      "edition": "revised",
+      "location": "#rev-tvc-client-review-interpreter-skill-md"
+    },
+    {
+      "source": "tvc-client-review-interpreter/agents/openai.yaml",
+      "bytes": 244,
+      "sha256": "be91039542fa0ee7448b282ca49252e89a516cbc14575448493df6f1dd5a002d",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-client-review-interpreter/references/deliverables.md",
+      "bytes": 1229,
+      "sha256": "a34693b93fe2c16dc1b0f76592296e079da34a60e51ed02a86ea67f62d4e6afe",
+      "edition": "new",
+      "location": "#rev-tvc-client-review-interpreter-references-deliverables-md"
+    },
+    {
+      "source": "tvc-concept-developer/SKILL.md",
+      "bytes": 487,
+      "sha256": "0d38b4c20810d30781591b9e117c250c3b4e9ce4ef1dcced887fb619c8a92f1f",
+      "edition": "revised",
+      "location": "#rev-tvc-concept-developer-skill-md"
+    },
+    {
+      "source": "tvc-concept-developer/agents/openai.yaml",
+      "bytes": 202,
+      "sha256": "ffcbbda4bf27c7575a0d9ba788c0b67248ade8b29d9b1d62cee34a1f11ab1e6e",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-concept-developer/references/deliverables.md",
+      "bytes": 4196,
+      "sha256": "246f93b1680e242345ebad991a035af3489bc75349311986c6cbe6a9dc5ba061",
+      "edition": "new",
+      "location": "#rev-tvc-concept-developer-references-deliverables-md"
+    },
+    {
+      "source": "tvc-concept-developer/references/proposal-logic.md",
+      "bytes": 2288,
+      "sha256": "5164e09e50e57c1dd9c681503f20eeb7e755c914d25f29f17f05428d7f233d06",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-concept-developer-references-proposal-logic-md"
+    },
+    {
+      "source": "tvc-director-treatment/SKILL.md",
+      "bytes": 572,
+      "sha256": "67827e3b4e589ace135009a5ae6a14d47c3dad401625f6fbfad9d6c404200651",
+      "edition": "revised",
+      "location": "#rev-tvc-director-treatment-skill-md"
+    },
+    {
+      "source": "tvc-director-treatment/agents/openai.yaml",
+      "bytes": 221,
+      "sha256": "e7e0e01aac50e8051967dbdec72b57c5af5c0741a159b658d7a8eea4d6426e74",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-director-treatment/references/deliverables.md",
+      "bytes": 4480,
+      "sha256": "41f73d6b99ea83da518f95de93fe410e78fcb1d84fc9110886bf473c9818015e",
+      "edition": "new",
+      "location": "#rev-tvc-director-treatment-references-deliverables-md"
+    },
+    {
+      "source": "tvc-director-treatment/references/visual-development.md",
+      "bytes": 3907,
+      "sha256": "e6a8211f73dd1c307a36815cb987eb621070c1e8a431c2fe1600d3db5ab568de",
+      "edition": "revised",
+      "location": "#rev-tvc-director-treatment-references-visual-development-md"
+    },
+    {
+      "source": "tvc-director/.gitignore",
+      "bytes": 16,
+      "sha256": "004511fce2f8d66699973a612997deeedb708c1dbba6db7cf5445cf3f9485c93",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-director/LICENSE",
+      "bytes": 1067,
+      "sha256": "d5ddbca6d673d5f02b30ce0e576db65c36d46ef9f2f7bd78f84558452055a068",
+      "edition": "unchanged",
+      "location": "../licenses/TVC-DIRECTOR-MIT.txt"
+    },
+    {
+      "source": "tvc-director/README.md",
+      "bytes": 9098,
+      "sha256": "18978914c6cf23bc46960e58843bef51965db756a96c12ed6d268b6026637c0a",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-director-readme-md"
+    },
+    {
+      "source": "tvc-director/README_en.md",
+      "bytes": 9624,
+      "sha256": "266fcb734ec442448d5e54e547e2c437be16ef70c0a9906bff2372b0f3e25754",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-director-readme-en-md"
+    },
+    {
+      "source": "tvc-director/SKILL.md",
+      "bytes": 1251,
+      "sha256": "21fc892ddfb4ee6285ef6d963d60f0dd885095bbb4001859aecc9080cfe9bf5d",
+      "edition": "revised",
+      "location": "#rev-tvc-director-skill-md"
+    },
+    {
+      "source": "tvc-director/references/delivery.md",
+      "bytes": 22976,
+      "sha256": "bf2ce485713ede501c2d965f51eaad295cbc319f35888d4060a255659b0ba8ab",
+      "edition": "revised",
+      "location": "#rev-tvc-director-references-delivery-md"
+    },
+    {
+      "source": "tvc-director/references/grids.md",
+      "bytes": 14383,
+      "sha256": "8e049c92279cbc7f4ee45b52591f291ba86abd95724259c239ab8266c66631ef",
+      "edition": "new",
+      "location": "#rev-tvc-director-references-grids-md"
+    },
+    {
+      "source": "tvc-director/references/pre-production.md",
+      "bytes": 15689,
+      "sha256": "886b958181bebb1acc646d270e6d9aa5a39b675fdee54e84ca9edcc8e8cb50d0",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-director-references-pre-production-md"
+    },
+    {
+      "source": "tvc-director/references/shot-language.md",
+      "bytes": 25889,
+      "sha256": "dadbe5b1ad9d09a7ce3f6f9f59a197d38b26781afc4d783fa1dee6eb717aa8e9",
+      "edition": "unchanged",
+      "location": "complete-professional-source-library.md#src-tvc-director-references-shot-language-md"
+    },
+    {
+      "source": "tvc-director/references/storyboard.md",
+      "bytes": 61345,
+      "sha256": "36242dd1da45842fcc1bea790935d30e0d57e457496b2c633b84b3592c7bcc83",
+      "edition": "revised",
+      "location": "#rev-tvc-director-references-storyboard-md"
+    },
+    {
+      "source": "tvc-director/references/treatment.md",
+      "bytes": 9858,
+      "sha256": "a79399c090e0a2545f831773f2aaba73f76306bc7c978127aad898a104296da4",
+      "edition": "revised",
+      "location": "#rev-tvc-director-references-treatment-md"
+    },
+    {
+      "source": "tvc-director/references/visual-brief.md",
+      "bytes": 13077,
+      "sha256": "c7cc719afc0ac4bd6cf3408e905f9d3e04b41138211ce3b231b794cd85c661d4",
+      "edition": "new",
+      "location": "#rev-tvc-director-references-visual-brief-md"
+    },
+    {
+      "source": "tvc-editing-director/SKILL.md",
+      "bytes": 438,
+      "sha256": "a37d60284cbca67db4e63ec4ad708042351036b65e23ecc557bd304f8cf5c202",
+      "edition": "revised",
+      "location": "#rev-tvc-editing-director-skill-md"
+    },
+    {
+      "source": "tvc-editing-director/agents/openai.yaml",
+      "bytes": 217,
+      "sha256": "41cc66606268629de195443b6a8b7ea651031c47d82fd4fb2e4a17677b2a61de",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-editing-director/references/deliverables.md",
+      "bytes": 963,
+      "sha256": "5c755b2f7ad53a24bbe946d0c2555ff89fb5de75b2e7fe72565ec527f9b40d17",
+      "edition": "new",
+      "location": "#rev-tvc-editing-director-references-deliverables-md"
+    },
+    {
+      "source": "tvc-ppm-producer/SKILL.md",
+      "bytes": 448,
+      "sha256": "2a0d690c766a233930e4f79149b58eefa812c6708356f0ccd9d7388e18a538ed",
+      "edition": "revised",
+      "location": "#rev-tvc-ppm-producer-skill-md"
+    },
+    {
+      "source": "tvc-ppm-producer/agents/openai.yaml",
+      "bytes": 199,
+      "sha256": "c4c12ffda2fbffd695d5c6e7c2f2798cc885de9505e598c3f1c67d301407c77f",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-ppm-producer/references/deliverables.md",
+      "bytes": 1161,
+      "sha256": "a40363e3f138784096507e2586a397191d0fda7ea060a1e4ff3b20af3d106394",
+      "edition": "new",
+      "location": "#rev-tvc-ppm-producer-references-deliverables-md"
+    },
+    {
+      "source": "tvc-storyboard-writer/SKILL.md",
+      "bytes": 461,
+      "sha256": "5e25ce93d751c1752d9137bda83b134cfe38a125e942c45ffe9cd88f34dec992",
+      "edition": "revised",
+      "location": "#rev-tvc-storyboard-writer-skill-md"
+    },
+    {
+      "source": "tvc-storyboard-writer/agents/openai.yaml",
+      "bytes": 230,
+      "sha256": "45e1514d5fed078db490013e96f8494050379442e34a0649d52449d1ac8a008a",
+      "edition": "unchanged",
+      "location": "source-auxiliary-records.json"
+    },
+    {
+      "source": "tvc-storyboard-writer/references/deliverables.md",
+      "bytes": 3812,
+      "sha256": "fefb1bd56efc6d804004bb42de2a6620f41151024cf1d3d49de4dd250f9b9bb8",
+      "edition": "new",
+      "location": "#rev-tvc-storyboard-writer-references-deliverables-md"
+    }
+  ]
+}

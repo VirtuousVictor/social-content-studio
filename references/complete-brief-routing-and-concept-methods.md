@@ -116,8 +116,8 @@ For a missing decision that prevents the requested work, a concise question can 
 
 - Use `assets/templates/` when the user needs copyable tables for brief, proposal, treatment, PPM, storyboard, prompt, edit, or review.
 - Use `scripts/make_content_tables.py` to convert tab-separated rows with a header into CSV.
-- Use `scripts/make_content_excel.py` when converting a TSV storyboard/prompt table into a lightweight `.xlsx` workbook without external dependencies.
-- For polished multi-sheet `.xlsx` workbooks, prefer the available spreadsheet runtime/tooling; include at minimum:
+- Use `scripts/make_content_excel.py` for a lightweight XLSX. Use [JSON rows or named worksheets](table-handoff.md) for multiline copy or multiple sheets. Both tools retain TSV support.
+- When the full TVC production workbook is requested, use the following three sheets unless the client specified a different layout. A single-table request stays a single table. Use suitable spreadsheet tooling for advanced formatting.
   - `分镜+Prompt` sheet with shot timing, frame content, camera, product/logo, sound, image prompt, video prompt, negative constraints, continuity lock, and regeneration notes.
   - `全片一致性` sheet with product, actor, location, color, camera, and forbidden-drift anchors.
   - `执行检查清单` sheet for production/AI-generation QA.

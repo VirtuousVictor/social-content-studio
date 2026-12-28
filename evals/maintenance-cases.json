@@ -1,0 +1,61 @@
+{
+  "skill_name": "social-content-studio",
+  "version": "1.5.1",
+  "run_instructions": [
+    "Use scripts/eval_case.py to present the prompt alone. Keep the reply and review it independently. Assess evidence and behaviour, including unrequested extras. Mark untriggered conditions and absent media separately."
+  ],
+  "evals": [
+    {
+      "id": "approved-dual-grid",
+      "prompt": "一支30秒无声横屏花店广告已批两张九宫格，分别覆盖0–15秒和15–30秒。只交模式四的 Multi-Phase 视频提示词，英文，不要出图。两位成年人，白衣花艺师、绿围裙店员，浅木柜台，左窗晨光。A1–9 依次是递出花束、空手收回、望向店员、店员理纸、最后一朵黄郁金香、互看、拿花、套白纸、右手从左向右递到中央。B1–9 是接上递花、店员抬头、指门以为是订单、花艺师摇头、递近、店员指自己、花艺师点头、店员左手接、闻花微笑。标每个 Segment、Phase 的格号、时间和衔接，镜头不越轴，不加尾卡。",
+      "assertions": [
+        "两张批准图分别作为两个故事段，段内按相邻画格分 Phase，说明采用段内时间还是全片时间。",
+        "两个区间接到 30 秒，18 格按顺序覆盖。衔接点延续同一朵花、花艺师右手、运动方向和侧别，不重复递出。",
+        "只交要求的英文文本，不要求再次审批，不新增尾卡或生成任务。"
+      ]
+    },
+    {
+      "id": "single-pass-grid",
+      "prompt": "We need only written materials in one reply, no images. For a silent 15-second 9:16 Instagram Reel give a text description of a clean nine-panel preview, panel notes and its finished video prompt together. Heldon is a fictional studio that binds booklets with a visible red thread. An adult folds a letter, slips it between two pages, then gives the booklet to a friend. One room, warm afternoon. We will attach approved photos later.",
+      "assertions": [
+        "Gives all nine ordered notes and the matching video prompt in the same answer, with no pause for approval.",
+        "No letters, panel numbers or dividers requested as live video overlays. Does not claim a file was rendered, uploaded or seen.",
+        "Storyboard and prompt agree on red thread, action and target length."
+      ]
+    },
+    {
+      "id": "preview-only",
+      "prompt": "For the same fictional product type, a studio booklet with a red stitched spine, I want only nine panel notes for a 15-second launch film. Horizontal 16:9. Someone returns a borrowed booklet with a pressed leaf. Give me the English text for my designer first. I'll approve before you write the final video prompt.",
+      "assertions": [
+        "Delivers just a coherent nine-frame designer preview in text with the supplied product details.",
+        "No final video prompt, publication copy, invented image files or rendering claims."
+      ]
+    },
+    {
+      "id": "timecode-source",
+      "prompt": "A 25-second cut is locked. I heard an unwanted repeated 'Again' after the kettle clicks. No timecodes or recordings are available. Fix the voice instructions only. The approved master sheet already has the one allowed 'Again' under V6. No reshoot.",
+      "assertions": [
+        "Keeps V6 once in the existing master list and leaves the remainder untouched.",
+        "No invented observed time, silence measurement or audition. Identifies a verification cue and exact recovery action.",
+        "Does not rewrite unrelated shots or duration."
+      ]
+    },
+    {
+      "id": "literal-table",
+      "prompt": "Give one JSON table as text, no file. Column headers are post, caption. The only data row has id 003 and a caption consisting of the exact dialogue \"Hold on.\" including the double quotes, then a blank line, then the hashtag #Handmade.",
+      "assertions": [
+        "JSON parses to two rows, preserving the header order and the string 003.",
+        "The caption contains both literal double quotes and two newline characters before the hashtag. No separate posts."
+      ]
+    },
+    {
+      "id": "timed-final-action",
+      "prompt": "Only give a continuous 15-second shot list in English for a 16:9 silent gallery screen. No cards, graphics, logo or hold. The red frame is open at the top, so a printed portrait can slide in. A grown daughter reveals the portrait of her father to him. He recognises the raised eyebrow in the sketch and copies it during the final second.",
+      "assertions": [
+        "Uses the final second for the living reaction. No generic two-second lockup.",
+        "Physical action matches the top opening. No unsupported moving parts.",
+        "Shot list only, continuous to 15 seconds."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Protect exact reference bytes when a repository is checked out on another OS.
+/references/complete-professional-source-library.md -text
+/references/source-revisions.md -text
+/references/source-fingerprints.json -text
+/references/source-editions.json -text
+/references/source-auxiliary-records.json -text
+/references/seedance-original-cases.json -text
+/licenses/*.txt -text
